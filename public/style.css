@@ -1,0 +1,68 @@
+/* SecondLife AI — large text, high contrast, visible focus.
+   Adapted from SecondLife Tech's stylesheet (same palette and rules):
+   black on white 21.00:1; white on blue #0b4f9c 8.04:1. Focus outline is
+   black with a 3px offset plus a white ring on buttons so it never sits
+   directly against the blue button background. */
+html { font-size: 19px; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #111111;
+  background: #ffffff;
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 1rem;
+}
+a, button, input, select, textarea { font-size: 1rem; }
+a { color: #0b4f9c; text-decoration: underline; }
+button {
+  background: #0b4f9c;
+  color: #ffffff;
+  border: 3px solid #0b4f9c;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+}
+button[disabled] { opacity: 0.6; cursor: wait; }
+:focus-visible, a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 4px solid #000000;
+  outline-offset: 3px;
+}
+button:focus { box-shadow: 0 0 0 3px #ffffff; }
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #ffffff;
+  color: #0b4f9c;
+  padding: 0.7rem 1.2rem;
+  font-weight: 700;
+}
+.skip-link:focus { position: static; left: auto; }
+label { display: block; margin: 0.8rem 0 0.2rem; font-weight: 700; }
+input[type="number"], select, textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 2px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  box-sizing: border-box;
+}
+.honesty {
+  background: #fff4d6;
+  border: 3px solid #111111;
+  padding: 0.8rem;
+  font-weight: 700;
+}
+.warning {
+  background: #fde8e8;
+  border: 3px solid #8b0000;
+  padding: 0.8rem;
+  font-weight: 700;
+}
+.basis { font-weight: 700; }
+.safeguards { border: 3px solid #0b4f9c; padding: 1rem; margin: 1rem 0; }
+.flag-list { background: #fff4d6; border: 2px solid #111111; padding: 0.8rem; }
+section { margin: 2rem 0; }
+footer { border-top: 3px solid #111111; margin-top: 2rem; padding-top: 1rem; }
+ol li { margin-bottom: 0.8rem; }
+.step-note { font-weight: 400; }

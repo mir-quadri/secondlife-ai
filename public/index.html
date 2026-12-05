@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecondLife AI — give an old device a safe second life</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+  <h1>SecondLife AI</h1>
+  <p>Describe an old device. An AI advisor drafts a personalised plan for its
+  best next life — then a deterministic guardrail layer checks every word
+  before you see it, adds the verified wipe checklist, and never lets the
+  AI promise that your data is "gone for good".</p>
+  <p class="honesty">This app gives guidance only. It never wipes a device —
+  only you can run the reset on the device itself, following your
+  manufacturer's steps for your exact model.</p>
+</header>
+
+<main id="main">
+  <section aria-labelledby="intake-heading">
+    <h2 id="intake-heading">Tell us about the device</h2>
+    <form id="intake-form">
+      <label for="deviceType">Device type</label>
+      <select id="deviceType" name="deviceType" required>
+        <option value="phone">Phone</option>
+        <option value="laptop">Laptop</option>
+        <option value="tablet">Tablet</option>
+        <option value="router">Router</option>
+      </select>
+
+      <label for="osFamily">Operating system</label>
+      <select id="osFamily" name="osFamily" required>
+        <option value="android">Android</option>
+        <option value="ios">iOS (Apple phone or tablet)</option>
+        <option value="windows">Windows</option>
+        <option value="macos">macOS</option>
+        <option value="chromeos">ChromeOS</option>
+        <option value="router-firmware">Router firmware</option>
+        <option value="unknown">Not sure</option>
+      </select>
+
+      <label for="ageYears">Approximate age in years (optional)</label>
+      <input type="number" id="ageYears" name="ageYears" min="0" max="50" step="1" inputmode="numeric">
+
+      <label for="condition">Condition</label>
+      <select id="condition" name="condition" required>
+        <option value="works well">Works well</option>
+        <option value="works with issues">Works, with issues (slow, battery, cracked screen…)</option>
+        <option value="broken">Broken / does not turn on</option>
+      </select>
+
+      <label for="dataDescription">What data is on it?</label>
+      <textarea id="dataDescription" name="dataDescription" rows="3" maxlength="1000" required
+        placeholder="e.g. family photos and my email account; or: banking app and tax documents"></textarea>
+
+      <label for="goal">Your goal</label>
+      <select id="goal" name="goal" required>
+        <option value="reuse">Reuse it myself</option>
+        <option value="family">Give it to family</option>
+        <option value="sell">Sell it</option>
+        <option value="donate">Donate it</option>
+        <option value="recycle">Recycle it</option>
+      </select>
+
+      <p><button type="submit" id="submit-btn">Get my plan</button></p>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="error-section" hidden aria-labelledby="error-heading">
+    <div class="warning" role="alert">
+      <h2 id="error-heading">The plan could not be generated</h2>
+      <p id="error-text"></p>
+      <p>No plan is shown, because this app never invents one. Please try again in a moment.</p>
+    </div>
+  </section>
+
+  <section id="result" hidden aria-labelledby="result-heading">
+    <h2 id="result-heading">Your plan</h2>
+
+    <div class="safeguards">
+      <h3>How this plan was checked</h3>
+      <p>The recommendation below was drafted by an AI model
+      (<span id="model-name"></span>) and then passed through a deterministic
+      guardrail layer. The wipe checklist, safety warnings, and handover
+      guidance come from a curated local knowledge base — the model never
+      writes those.</p>
+      <div id="guardrail-flags"></div>
+      <div id="sensitive-warning"></div>
+    </div>
+
+    <h3>Recommendation</h3>
+    <div id="plan-text"></div>
+
+    <div id="device-warning"></div>
+
+    <h3>Before it changes hands: the wipe checklist</h3>
+    <p class="basis" id="wipe-basis"></p>
+    <ol id="wipe-steps"></ol>
+
+    <h3>Handing it over</h3>
+    <p id="goal-note"></p>
+    <p id="handover"></p>
+
+    <p class="honesty" id="honesty-line"></p>
+  </section>
+</main>
+
+<footer>
+  <p>SecondLife AI — built for SLAY HACKS 2026. Guidance is generic and does
+  not replace your manufacturer's instructions for your exact model.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

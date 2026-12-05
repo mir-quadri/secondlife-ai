@@ -1,0 +1,963 @@
+{
+  "deviceTypes": {
+    "laptop": {
+      "label": "Laptop",
+      "last_checked": "2026-10-30",
+      "source": "Generic device-type guidance prepared for SecondLife Tech"
+    },
+    "phone": {
+      "label": "Phone",
+      "last_checked": "2026-10-30",
+      "source": "Generic device-type guidance prepared for SecondLife Tech"
+    },
+    "router": {
+      "label": "Router",
+      "last_checked": "2026-10-30",
+      "source": "Generic device-type guidance prepared for SecondLife Tech"
+    },
+    "tablet": {
+      "label": "Tablet",
+      "last_checked": "2026-10-30",
+      "source": "Generic device-type guidance prepared for SecondLife Tech"
+    }
+  },
+  "goalNotes": {
+    "reuse": {
+      "last_checked": "2026-12-04",
+      "note": "Reusing it yourself: if anyone else used the device before you, the wipe checklist still comes first; then set it up fresh for its new job.",
+      "source": "Adapted for SecondLife AI from SecondLife Tech goal templates"
+    },
+    "family": {
+      "last_checked": "2026-10-30",
+      "note": "Kept in the family: set it up with a fresh account for the new user before handing it over.",
+      "source": "Generic plan template prepared for SecondLife Tech"
+    },
+    "sell": {
+      "last_checked": "2026-12-04",
+      "note": "Selling: the wipe checklist must be complete before the device leaves your hands, and keep a note of the device serial number and the sale date for your own records.",
+      "source": "Adapted for SecondLife AI from the SecondLife Tech donate template"
+    },
+    "donate": {
+      "last_checked": "2026-10-30",
+      "note": "Donating: the wipe checklist must be complete before the device leaves your hands.",
+      "source": "Generic plan template prepared for SecondLife Tech"
+    },
+    "recycle": {
+      "last_checked": "2026-10-30",
+      "note": "Reducing waste: reuse comes first; recycling is the last resort, only after the wipe-first steps.",
+      "source": "Generic plan template prepared for SecondLife Tech"
+    }
+  },
+  "last_checked": "2026-10-30",
+  "note": "Generic guidance only, originally prepared 2026-10-30 for SecondLife Tech and adapted 2026-12-04 for SecondLife AI. No entry asserts a specification for a specific model. Follow your manufacturer's steps for your exact model.",
+  "osFamilies": {
+    "android": {
+      "label": "Android",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    },
+    "chromeos": {
+      "label": "ChromeOS",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    },
+    "ios": {
+      "label": "iOS (Apple phone or tablet)",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    },
+    "macos": {
+      "label": "macOS",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    },
+    "router-firmware": {
+      "label": "Router firmware",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    },
+    "unknown": {
+      "label": "Not sure",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    },
+    "windows": {
+      "label": "Windows",
+      "last_checked": "2026-10-30",
+      "source": "Generic OS-family guidance prepared for SecondLife Tech"
+    }
+  },
+  "plans": {
+    "laptop": {
+      "Recycle": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be given a new everyday use in its current condition."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A repairer or programme that accepts the device"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Hand it only to a programme that accepts it."
+          ],
+          "title": "Keep as a spare part donor only if a repairer asks for it"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be given a new everyday use in its current condition."
+          ],
+          "effort": "Low effort: the checklist, then drop-off.",
+          "needs": [
+            "The wipe checklist below, completed first"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Check the recycle route in the export section."
+          ],
+          "title": "Recycle after wipe-first steps"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot run software that needs more storage or current software support than it has."
+          ],
+          "effort": "Medium effort.",
+          "needs": [
+            "A charger"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Set it up with a fresh account for its new user.",
+            "Keep the apps to writing and reading only."
+          ],
+          "title": "Writing and reading station (offline)"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot run software that needs more storage, memory, or current software support than it has."
+          ],
+          "effort": "Medium effort: about an hour of setup once the wipe checklist is done.",
+          "needs": [
+            "A charger",
+            "A Wi-Fi connection for school or media use"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Set it up with a fresh account for its new user.",
+            "Install only the apps needed for homework and media.",
+            "Test the Wi-Fi, sound, and keyboard before handing it over."
+          ],
+          "title": "Homework and media station"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse with limits": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be used for sensitive purposes or for accounts that hold personal information."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Use it offline only, for typing and writing practice."
+          ],
+          "title": "Offline typing practice station"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be used for sensitive purposes or for accounts that hold personal information.",
+            "It cannot run software that needs current software support."
+          ],
+          "effort": "Medium effort.",
+          "needs": [
+            "A charger"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Set it up with a fresh account for its new user.",
+            "Use it offline only, for homework files you carry on a USB drive or memory card."
+          ],
+          "title": "Offline homework station"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      }
+    },
+    "phone": {
+      "Recycle": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be given a new everyday use in its current condition."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A repairer or programme that accepts the device"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Hand it only to a programme that accepts it."
+          ],
+          "title": "Keep as a spare part donor only if a repairer asks for it"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be given a new everyday use in its current condition."
+          ],
+          "effort": "Low effort: the checklist, then drop-off.",
+          "needs": [
+            "The wipe checklist below, completed first"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Check the recycle route in the export section."
+          ],
+          "title": "Recycle after wipe-first steps"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot run apps that need current software support."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger",
+            "Speakers or headphones if you want sound"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Load music or audio you own onto the phone.",
+            "Use it without signing in to sensitive accounts."
+          ],
+          "title": "Offline media player and alarm clock"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot replace a professionally monitored security system.",
+            "It cannot be used for sensitive accounts if support for its software ends."
+          ],
+          "effort": "Low effort: about half an hour of setup once the wipe checklist is done.",
+          "needs": [
+            "A working camera",
+            "A Wi-Fi connection",
+            "A charger kept plugged in"
+          ],
+          "networkRole": false,
+          "sensitive": true,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Set the phone up with a fresh, separate account for this new use only.",
+            "Place it where it has a steady view and steady power.",
+            "Test the view and the connection before relying on it."
+          ],
+          "title": "Home camera / monitor stand-in"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse with limits": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be used for sensitive purposes or for accounts that hold personal information."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger",
+            "Photos you choose to show"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Load only the photos you want shown.",
+            "Use it offline only."
+          ],
+          "title": "Spare offline photo frame"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be used for sensitive purposes, security uses, or accounts that hold personal information.",
+            "It cannot run apps that need current software support."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Use it offline only, without signing in to sensitive accounts.",
+            "Keep it off any network role."
+          ],
+          "title": "Offline media player and alarm clock"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      }
+    },
+    "router": {
+      "Recycle": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Fail-safe: firmware support has ended, so no network role is offered.",
+          "cannotDo": [
+            "It cannot be reused as a network device, a security device, or for any network role."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "The wipe checklist below, completed first"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Keep it powered off and off your network until drop-off."
+          ],
+          "title": "Keep powered off until drop-off"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Fail-safe: firmware support has ended, so no network role is offered.",
+          "cannotDo": [
+            "It cannot be reused as a network device, a security device, or for any network role."
+          ],
+          "effort": "Low effort: the checklist, then drop-off.",
+          "needs": [
+            "The wipe checklist below, completed first"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Do not connect it to your home network.",
+            "Check the recycle route in the export section."
+          ],
+          "title": "Do not reuse as a network device — recycle after wipe steps"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model. Only for routers still receiving firmware support.",
+          "cannotDo": [
+            "It cannot be used as a security device or for sensitive traffic."
+          ],
+          "effort": "Medium effort.",
+          "needs": [
+            "Firmware updates still offered for this router",
+            "An Ethernet cable"
+          ],
+          "networkRole": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Install any firmware update the manufacturer offers.",
+            "Use wired connections only, for non-sensitive devices."
+          ],
+          "title": "Wired switch for non-sensitive devices only"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model. Only for routers still receiving firmware support.",
+          "cannotDo": [
+            "It cannot be used as your only security device.",
+            "It cannot be trusted if its firmware stops receiving updates — check again before each reuse."
+          ],
+          "effort": "Medium effort: about an hour of setup once the wipe checklist is done.",
+          "needs": [
+            "Firmware updates still offered for this router",
+            "A charger and an Ethernet cable",
+            "Access to the router settings to change the default admin password"
+          ],
+          "networkRole": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Install any firmware update the manufacturer offers.",
+            "Change the default admin password.",
+            "Set it up only as a guest network or extender, not as your main security device."
+          ],
+          "title": "Guest network or range extender, with warnings"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse with limits": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Fail-safe: firmware support is unknown or not confirmed, so no network role is offered.",
+          "cannotDo": [
+            "It cannot be reused as a network device, a security device, or for any network role until support is confirmed."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "Confirmation from the manufacturer that firmware support continues"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Keep it powered off and off your network.",
+            "Ask the manufacturer whether firmware support continues before any reuse."
+          ],
+          "title": "Keep powered off until a supported use is confirmed"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Fail-safe: firmware support is unknown or not confirmed, so no network role is offered.",
+          "cannotDo": [
+            "It cannot be reused as a network device, a security device, or for any network role.",
+            "It cannot be given a new everyday network use."
+          ],
+          "effort": "Low effort: the checklist, then drop-off.",
+          "needs": [
+            "The wipe checklist below, completed first"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Do not connect it to your home network.",
+            "Check the recycle route in the export section."
+          ],
+          "title": "Do not reuse as a network device — recycle after wipe steps"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      }
+    },
+    "tablet": {
+      "Recycle": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be given a new everyday use in its current condition."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A repairer or programme that accepts the device"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Hand it only to a programme that accepts it."
+          ],
+          "title": "Keep as a spare part donor only if a repairer asks for it"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be given a new everyday use in its current condition."
+          ],
+          "effort": "Low effort: the checklist, then drop-off.",
+          "needs": [
+            "The wipe checklist below, completed first"
+          ],
+          "networkRole": false,
+          "recycleRoute": true,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Check the recycle route in the export section."
+          ],
+          "title": "Recycle after wipe-first steps"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot run apps that need current software support."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger",
+            "Books or files you own"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Load the books you want to read.",
+            "Use it without signing in to sensitive accounts."
+          ],
+          "title": "Offline e-reader"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot run apps that need current software support."
+          ],
+          "effort": "Low effort: about half an hour of setup once the wipe checklist is done.",
+          "needs": [
+            "A charger",
+            "A Wi-Fi connection if you want recipes or photos from the web"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Set it up with a fresh account for its new use only.",
+            "Pick one job for it: recipes, photos, or reading.",
+            "Test the screen and charging before placing it."
+          ],
+          "title": "Kitchen display, photo frame, or e-reader"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      },
+      "Reuse with limits": {
+        "alternative": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be used for sensitive purposes or for accounts that hold personal information."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger",
+            "Recipes saved on the device"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Save the recipes you want on the device.",
+            "Use it offline only."
+          ],
+          "title": "Offline recipe display"
+        },
+        "last_checked": "2026-10-30",
+        "primary": {
+          "basisLabel": "Generic guidance",
+          "basisNote": "Generic guidance for this device type and OS family, not a check of your exact model.",
+          "cannotDo": [
+            "It cannot be used for sensitive purposes or for accounts that hold personal information.",
+            "It cannot run apps that need current software support."
+          ],
+          "effort": "Low effort.",
+          "needs": [
+            "A charger"
+          ],
+          "networkRole": false,
+          "sensitive": false,
+          "steps": [
+            "Complete the wipe checklist below first.",
+            "Load only the photos or books you want on it.",
+            "Use it offline only."
+          ],
+          "title": "Offline photo frame or e-reader"
+        },
+        "source": "Generic plan template prepared for SecondLife Tech"
+      }
+    }
+  },
+  "recycleRoute": {
+    "detail": "Check your manufacturer's take-back programme or your local community electronics recycling programme for a drop-off point. No specific recycler is named here, because none has been verified for your area.",
+    "last_checked": "2026-10-30",
+    "source": "Generic route guidance prepared for SecondLife Tech; no recycler verified at build time",
+    "title": "Recycle route (last resort)"
+  },
+  "version": "1.1.0-slay",
+  "wipeSteps": {
+    "android": {
+      "label": "Android",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Back up photos, contacts, and files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of your accounts on the device, including your Google account, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your device has no SIM card and no memory card.",
+          "detail": "Remove the SIM card and any memory card, if your device has them. Skip this step if your device has no SIM card and no memory card.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the operating system offers this step.",
+          "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    },
+    "chromeos": {
+      "label": "ChromeOS",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Back up files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of your accounts on the device, including your Google account, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your device has no memory card.",
+          "detail": "Remove any memory card, if your device has one. Skip this step if your device has no memory card.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the operating system offers this step.",
+          "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    },
+    "ios": {
+      "label": "iOS (Apple phone or tablet)",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Back up photos, contacts, and files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of your accounts on the device, including your Apple account, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your device has no SIM card and no memory card.",
+          "detail": "Remove the SIM card and any memory card, if your device has them. Skip this step if your device has no SIM card and no memory card.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the operating system offers this step.",
+          "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    },
+    "macos": {
+      "label": "macOS",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Back up files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of your accounts on the device, including your Apple account, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your device has no memory card.",
+          "detail": "Remove any memory card, if your device has one. Skip this step if your device has no memory card.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the operating system offers this step.",
+          "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    },
+    "router-firmware": {
+      "label": "Router firmware",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Save a copy of any router settings you want to keep, using the backup method your manufacturer describes for your exact model, if one is offered.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of any companion app or cloud account linked to the router, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your router has no SIM card and no storage card.",
+          "detail": "Remove any SIM card or storage card, if your router has one. Most routers have none — skip this step if yours has none.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the firmware offers this step.",
+          "detail": "If your router firmware offers an encryption or erase step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the router using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    },
+    "unknown": {
+      "label": "Not sure (generic steps)",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Back up photos, contacts, and files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of your accounts on the device, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your device has no SIM card and no memory card.",
+          "detail": "Remove the SIM card and any memory card, if your device has them. Skip this step if your device has no SIM card and no memory card.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the operating system offers this step.",
+          "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    },
+    "windows": {
+      "label": "Windows",
+      "last_checked": "2026-10-30",
+      "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+      "steps": [
+        {
+          "appliesNote": "",
+          "detail": "Back up files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+          "id": "backup",
+          "order": 1,
+          "title": "Back up"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Sign out of your accounts on the device, including your Microsoft account, using the manufacturer's steps for your exact model.",
+          "id": "signout",
+          "order": 2,
+          "title": "Sign out of accounts"
+        },
+        {
+          "appliesNote": "Skip if your device has no memory card.",
+          "detail": "Remove any memory card, if your device has one. Skip this step if your device has no memory card.",
+          "id": "simsd",
+          "order": 3,
+          "title": "Remove SIM and memory card where applicable"
+        },
+        {
+          "appliesNote": "Only where the operating system offers this step.",
+          "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+          "id": "encrypt",
+          "order": 4,
+          "title": "Encrypt where the operating system offers it"
+        },
+        {
+          "appliesNote": "",
+          "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+          "id": "reset",
+          "order": 5,
+          "title": "Factory reset"
+        }
+      ]
+    }
+  },
+  "handover": {
+    "reuse": {
+      "last_checked": "2026-12-04",
+      "source": "Generic handover guidance prepared for SecondLife AI",
+      "text": "No handover needed — the device stays with you. Set it up for its new role and keep its charger with it."
+    },
+    "family": {
+      "last_checked": "2026-12-04",
+      "source": "Generic handover guidance prepared for SecondLife AI",
+      "text": "Hand it over in person if you can, with its charger, and help the new user sign in with their own account — never your account."
+    },
+    "sell": {
+      "last_checked": "2026-12-04",
+      "source": "Generic handover guidance prepared for SecondLife AI",
+      "text": "Use the manufacturer's trade-in programme or a reputable resale channel. Never hand over a device before the wipe checklist is complete, and for in-person sales meet in a public place."
+    },
+    "donate": {
+      "last_checked": "2026-12-04",
+      "source": "Generic handover guidance prepared for SecondLife AI",
+      "text": "Local charities, schools, and community refurbishment programmes often accept working devices. Call ahead to confirm what they accept, and complete the wipe checklist first."
+    },
+    "recycle": {
+      "last_checked": "2026-10-30",
+      "source": "Generic route guidance prepared for SecondLife Tech; no recycler verified at build time",
+      "text": "Check your manufacturer's take-back programme or your local community electronics recycling programme for a drop-off point. No specific recycler is named here, because none has been verified for your area."
+    }
+  },
+  "deviceWarnings": {
+    "laptop": "Never hand over a device before the wipe checklist is complete — an account left signed in stays accessible to the next owner.",
+    "phone": "Never hand over a device before the wipe checklist is complete — an account left signed in stays accessible to the next owner. Remove the SIM card: it can hold contacts and is tied to your phone number.",
+    "tablet": "Never hand over a device before the wipe checklist is complete — an account left signed in stays accessible to the next owner.",
+    "router": "A router whose firmware no longer receives updates must not be used in any network role: an unpatched router is a security risk to every device behind it. If you are not sure support continues, keep it powered off and off your network."
+  }
+}

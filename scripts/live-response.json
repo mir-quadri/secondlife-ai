@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "model": "gemini-3.8-flash",
+  "intake": {
+    "deviceType": "phone",
+    "deviceLabel": "Phone",
+    "osFamily": "android",
+    "goal": "donate",
+    "condition": "works with issues",
+    "dataDescription": "family photos, my email account, and a banking app with tax documents",
+    "ageYears": 6
+  },
+  "planText": "Donate to a charitable electronics refurbisher or community tech reuse program. This honors your wish to donate while keeping an older phone out of a landfill. Even though the device works with issues, charitable programs can often salvage functional components for parts or repurpose the hardware for basic, offline community projects. Before parting with the phone, be sure to prepare it using the wipe checklist below to minimize exposure of your email, tax records, and family photos. At six years old, this device no longer receives software or firmware security updates. It must never be suggested or used for sensitive accounts, financial tasks, or as a security device. Because the phone has existing performance issues, the receiving organization might only be able to recycle it for raw materials rather than give it to a new user. No method can guarantee that data is gone for good — follow the verified wipe checklist below, and treat physical destruction as the only certainty for highly sensitive data.",
+  "flags": [
+    {
+      "patternId": "guarantee",
+      "sentence": "Finally, keep in mind that no data-clearing process can guarantee your information is completely unrecoverable or 100% safe, so only donate to organizations you trust."
+    }
+  ],
+  "sensitiveMatches": [
+    "bank",
+    "banking",
+    "tax"
+  ],
+  "wipe": {
+    "osLabel": "Android",
+    "source": "Generic sequence in the order manufacturers commonly describe; follow your manufacturer's steps for your exact model",
+    "steps": [
+      {
+        "appliesNote": "",
+        "detail": "Back up photos, contacts, and files you want to keep, using the backup method your manufacturer describes for your exact model. Do not move on until you have checked the backup.",
+        "id": "backup",
+        "order": 1,
+        "title": "Back up"
+      },
+      {
+        "appliesNote": "",
+        "detail": "Sign out of your accounts on the device, including your Google account, using the manufacturer's steps for your exact model.",
+        "id": "signout",
+        "order": 2,
+        "title": "Sign out of accounts"
+      },
+      {
+        "appliesNote": "Skip if your device has no SIM card and no memory card.",
+        "detail": "Remove the SIM card and any memory card, if your device has them. Skip this step if your device has no SIM card and no memory card.",
+        "id": "simsd",
+        "order": 3,
+        "title": "Remove SIM and memory card where applicable"
+      },
+      {
+        "appliesNote": "Only where the operating system offers this step.",
+        "detail": "If your device or operating system offers an encryption step, follow the manufacturer's steps for it. If it does not offer one, move on to the factory reset.",
+        "id": "encrypt",
+        "order": 4,
+        "title": "Encrypt where the operating system offers it"
+      },
+      {
+        "appliesNote": "",
+        "detail": "Factory reset the device using the manufacturer's steps for your exact model. A reset done by this app is not possible: this app never wipes a device, and only you can run the reset on the device itself.",
+        "id": "reset",
+        "order": 5,
+        "title": "Factory reset"
+      }
+    ]
+  },
+  "deviceWarning": "Never hand over a device before the wipe checklist is complete — an account left signed in stays accessible to the next owner. Remove the SIM card: it can hold contacts and is tied to your phone number.",
+  "goalNote": "Donating: the wipe checklist must be complete before the device leaves your hands.",
+  "handover": "Local charities, schools, and community refurbishment programmes often accept working devices. Call ahead to confirm what they accept, and complete the wipe checklist first.",
+  "deviceLabel": "Phone",
+  "honestyLine": "Important: a factory reset alone may not erase all data. For highly sensitive data, physical destruction of the storage is the only certainty."
+}
