@@ -62,6 +62,12 @@ test("client sends the key only in the x-goog-api-key header, to the locked mode
   assert.ok(seen.url.includes("/models/gemini-3.8-flash:generateContent"));
   assert.equal(seen.opts.headers["x-goog-api-key"], "TEST-KEY-NOT-REAL");
   assert.ok(!seen.url.includes("TEST-KEY-NOT-REAL"), "key must never appear in the URL");
+  const body = JSON.parse(seen.opts.body);
+  assert.deepEqual(body.generationConfig, {
+    temperature: 0.4,
+    maxOutputTokens: 2048,
+    thinkingConfig: { thinkingLevel: "low" },
+  });
 });
 
 test("non-2xx Gemini response throws (no fallback text)", async () => {

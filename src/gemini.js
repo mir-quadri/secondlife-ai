@@ -17,7 +17,15 @@
 export const GEMINI_MODEL = "gemini-3.8-flash";
 export const GEMINI_API_BASE = "https://generativelanguage.googleapis.com";
 export const MAX_PLAN_CHARS = 6000;
-export const CALL_TIMEOUT_MS = 180000; // free-tier Gemini can take ~40-60s
+export const CALL_TIMEOUT_MS = 180000; // local default: free-tier Gemini can take ~40-60s
+export const VERCEL_CALL_TIMEOUT_MS = 120000; // inside the 300s function limit; measured free-tier outliers reach ~51s
+
+/** Effective per-call timeout, computed at call time: on Vercel the
+ * function has a hard duration cap, so abort earlier (50s) and fail
+ * loudly rather than be killed mid-request; locally keep 180s. */
+export function effectiveTimeoutMs() {
+  return process.env.VERCEL ? VERCEL_CALL_TIMEOUT_MS : CALL_TIMEOUT_MS;
+}
 
 /**
  * Build the plan prompt from a validated device intake.
@@ -118,9 +126,19 @@ export function createGeminiClient(options) {
           },
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.4, maxOutputTokens: 4096 },
+            generationConfig: {
+              temperature: 0.4,
+              maxOutputTokens: 2048,
+              // Gemini 3.x Flash thinks by default; thinking tokens burn
+              // wall-clock time and output budget even though the prompt
+              // caps the visible reply at 250 words. The lowest thinking
+              // level keeps the call fast enough for serverless limits.
+              // ("minimal" is rejected by the API for this model —
+              // verified live 2026-12-06; "low" is the floor.)
+              thinkingConfig: { thinkingLevel: "low" },
+            },
           }),
-          signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
+          signal: AbortSignal.timeout(effectiveTimeoutMs()),
         },
       );
     } catch (err) {

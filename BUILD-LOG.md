@@ -61,3 +61,22 @@ Blocker (why there is no live URL yet):
 ## Vercel deployment fix (Dec 6, 2026)
 
 First Vercel deployment (from the git-linked project) failed at runtime with FUNCTION_INVOCATION_FAILED on every route: the build log said "Using server.js as the root entrypoint" — Vercel's zero-config Node-server detection claimed the root server.js, imported it as a function entrypoint, and nothing listened (server.js only listens when run as main). Fix: renamed server.js → local-server.js (start script, api/plan.js and test imports updated; 22/22 tests still pass) so Vercel uses the intended layout instead — static frontend from public/ plus the api/plan.js serverless function (maxDuration 60, includeFiles data/knowledge-base.json, as configured in vercel.json and smoke-tested locally before the first deploy).
+
+## Gemini latency fix (Dec 6, 2026)
+
+Problem: on Vercel, POST /api/plan timed out at the 60s function limit (GET / was fine). Locally the same call took 13–36s. Root cause: the generateContent request set maxOutputTokens 4096 and no thinking config, so Gemini 3.x Flash's default thinking burned wall-clock time and output tokens even though the prompt caps the visible reply at 250 words.
+
+Changes (src/gemini.js, vercel.json):
+- generationConfig is now { temperature: 0.4, maxOutputTokens: 2048, thinkingConfig: { thinkingLevel: "low" } }. NOTE: "minimal" was tried first and the API rejected it live (HTTP 400: "Thinking level MINIMAL is not supported for this model"); "low" is the lowest level this model accepts.
+- Call timeout is now environment-aware, computed at call time via effectiveTimeoutMs(): 50s when process.env.VERCEL is set, otherwise the local 180s (CALL_TIMEOUT_MS export unchanged).
+- vercel.json: api/plan.js maxDuration raised 60 → 300.
+- Unchanged: model lock (gemini-3.8-flash, override throws), key only in x-goog-api-key header, fail-loud policy (any failure throws → HTTP 502, no fallback text), the prompt's 250-word cap, validatePlanText.
+- Tests: 22/22 pass; the request-shape test now also asserts the new generationConfig.
+
+Measured locally (node local-server.js, real Gemini calls, donate-an-Android-phone intake):
+- Call 1: HTTP 200 in 4.70s — honesty line present; guardrail flagged a "100% unrecoverable" sentence; sensitive matches bank/banking/tax.
+- Call 2: HTTP 200 in 51.03s — honesty line present; guardrail fired the same way. (Outlier: free-tier latency variance. Under the 50s Vercel-side abort this call would have failed loudly with a 502 — worth watching after redeploy; maxDuration is now 300, so the client timeout, not Vercel, is the binding limit.)
+- Extra call 3: HTTP 502 in 2.14s — Gemini returned a transient 503 "high demand"; the app failed loudly with no plan, as designed.
+- Extra call 4: HTTP 200 in 9.30s.
+
+Typical successful calls dropped from 13–36s to ~5–10s.
