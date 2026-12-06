@@ -43,7 +43,7 @@ npm test
 
 ## Layout
 
-- `server.js` — HTTP server: static frontend + `POST /api/plan`.
+- `local-server.js` — HTTP server: static frontend + `POST /api/plan`.
 - `src/gemini.js` — Gemini client. Model locked to `gemini-3.8-flash`; any override throws.
 - `src/guardrails.js` — the deterministic guardrail layer (pure, fully tested).
 - `src/knowledge.js`, `data/knowledge-base.json` — curated wipe steps, warnings, goal notes, handover guidance (adapted from the author's earlier SecondLife Tech knowledge base).

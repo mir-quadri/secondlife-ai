@@ -2,16 +2,16 @@
  * Vercel serverless entry for POST /api/plan.
  *
  * This is a thin adapter only: it reuses the exact same modules as the
- * local server (server.js) — validateIntake + MAX_BODY_CHARS from
- * server.js, the Gemini client from src/gemini.js, the guardrail layer
+ * local server (local-server.js) — validateIntake + MAX_BODY_CHARS from
+ * local-server.js, the Gemini client from src/gemini.js, the guardrail layer
  * from src/guardrails.js, and the curated knowledge base from
  * src/knowledge.js. No app logic lives here, and the local `npm start`
  * path is unchanged.
  *
- * FAILURE POLICY (same as server.js): if Gemini fails, return HTTP 502
+ * FAILURE POLICY (same as local-server.js): if Gemini fails, return HTTP 502
  * with an error and NO plan. If no API key is configured, return 500.
  */
-import { MAX_BODY_CHARS, validateIntake } from "../server.js";
+import { MAX_BODY_CHARS, validateIntake } from "../local-server.js";
 import { resolveApiKey } from "../src/env.js";
 import { createGeminiClient, GEMINI_MODEL } from "../src/gemini.js";
 import { applyGuardrails } from "../src/guardrails.js";

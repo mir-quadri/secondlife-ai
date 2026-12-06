@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { createAppServer, validateIntake } from "../server.js";
+import { createAppServer, validateIntake } from "../local-server.js";
 import { CORRECTION_SENTENCE, HONESTY_LINE } from "../src/guardrails.js";
 import { loadKnowledgeBase } from "../src/knowledge.js";
 

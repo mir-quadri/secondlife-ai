@@ -36,7 +36,7 @@ SecondLife AI is built as a pipeline of four explicit stages, each with a define
 
 ## Technical architecture (rubric: Technical Architecture)
 
-- **Runtime:** dependency-free Node.js HTTP server (`server.js`) serving a static frontend plus `POST /api/plan`. The same modules power a thin Vercel serverless adapter (`api/plan.js`) for deployment, so local and deployed behaviour share one code path.
+- **Runtime:** dependency-free Node.js HTTP server (`local-server.js`) serving a static frontend plus `POST /api/plan`. The same modules power a thin Vercel serverless adapter (`api/plan.js`) for deployment, so local and deployed behaviour share one code path.
 - **Model client (`src/gemini.js`):** Google Gemini, model locked in code to `gemini-3.8-flash` — an attempted override throws at construction. The API key is read server-side from the environment and sent only in the `x-goog-api-key` header; it never reaches the browser, a URL, a log, or a response.
 - **Guardrail layer (`src/guardrails.js`):** pure deterministic functions — sentence-level forbidden-claim scanning with replacement + disclosure flags, knowledge-base injection, sensitive-data detection, and the unconditional honesty line. No model output bypasses it.
 - **Knowledge base (`src/knowledge.js`, `data/knowledge-base.json`):** curated wipe steps (7 OS families × 5 steps), per-device warnings, goal notes, and handover guidance, injected deterministically per device type.

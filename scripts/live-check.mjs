@@ -5,7 +5,7 @@
 // This is evidence tooling: if the live call fails, this script fails.
 import { writeFileSync } from "node:fs";
 
-import { createAppServer } from "../server.js";
+import { createAppServer } from "../local-server.js";
 import { resolveApiKey } from "../src/env.js";
 
 const apiKey = resolveApiKey();
