@@ -80,3 +80,11 @@ Measured locally (node local-server.js, real Gemini calls, donate-an-Android-pho
 - Extra call 4: HTTP 200 in 9.30s.
 
 Typical successful calls dropped from 13–36s to ~5–10s.
+
+## Vercel deployment — LIVE (Dec 6, 2026)
+
+After Mir reconnected the Vercel connector (team access for mir-quadris-projects), the project was created via the connector (prj_AFa2Q6ux3bYJthhH5eY5AyInwR7V), linked to github.com/mir-quadri/secondlife-ai, and AI_DRAFT_API_KEY was set as an encrypted project env var (production/preview/development) — value never printed. Production URL: https://secondlife-ai-phi.vercel.app
+
+Two fixes were needed (both documented above): (1) server.js → local-server.js rename after Vercel's root-entrypoint detection broke every route; (2) Gemini latency — thinkingLevel "low" (the API rejects "minimal" for gemini-3.8-flash), maxOutputTokens 2048, Vercel-side client timeout 120s, vercel.json maxDuration 300.
+
+Live verification against the production URL (Dec 6, 2026, ~01:15 ET): GET / → 200 with the real page. POST /api/plan (Android phone, donate, banking/tax data) → HTTP 200 in 8.5s and 3.6s on two calls; both returned a real Gemini plan with the honesty line, sensitiveMatches [bank, banking, tax], a wipe object with curated steps, device warning, goal note and handover text — and the guardrail layer fired on both live calls (1 flag each; a "guarantee" sentence replaced and disclosed). Tests: 22/22.

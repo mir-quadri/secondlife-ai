@@ -10,7 +10,7 @@ SecondLife AI is a four-stage agent pipeline that gives old devices a safe secon
 
 ## Live demo
 
-- **Live deployed build:** `[PLACEHOLDER — live deployment URL to be inserted]`
+- **Live deployed build:** `https://secondlife-ai-phi.vercel.app`
 - **Source repository:** https://github.com/mir-quadri/secondlife-ai
 - **Technical walkthrough video:** https://www.youtube.com/watch?v=wyGkJANK4bY
 
